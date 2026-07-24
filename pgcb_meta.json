@@ -1,0 +1,7 @@
+{
+  "data_start": "2015-04-19 00:00:00",
+  "data_end": "2025-06-17 12:00:00",
+  "n_hourly_rows": 89101,
+  "n_daily_rows": 3713,
+  "best_model": "XGBoost"
+}
